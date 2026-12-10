@@ -41,7 +41,7 @@ A [retro](retro/RETRO.md) closes the loop. It reads a finished session, finds ev
 Requires `node`, `python3`, `jq` and `perl`.
 
 ```bash
-git clone https://github.com/<org>/teach-once .claude/teach-once
+git clone https://github.com/SongPilotAI/teach-once .claude/teach-once
 ```
 
 Merge [`settings.example.json`](settings.example.json) into your project's `.claude/settings.json`. Then check it:
