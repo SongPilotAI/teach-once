@@ -2,7 +2,7 @@
 
 **Correct your AI coding agent once. Never again.**
 
-We're a band. We also run [SongPilot](https://songpilot.ai), a music career platform with 15 services, and AI agents write most of our code. The hard part wasn't getting agents to write code. It was getting them to stop making the same mistake twice.
+[SongPilot](https://songpilot.ai) is a music career platform with 15 services. One engineer runs all of it, and AI agents write most of the code. The hard part wasn't getting agents to write code. It was getting them to stop making the same mistake twice.
 
 This repo is the system we built for that. It works with Claude Code and takes about three minutes to set up.
 
